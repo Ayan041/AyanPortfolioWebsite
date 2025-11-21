@@ -33,21 +33,21 @@ const Footer = () => {
                     <h3 className="text-xl font-semibold text-white">Connect With Me</h3>
                     <div className="flex gap-5 mt-4">
                         <a
-                            href="https://github.com/yourusername"
+                            href="https://github.com/Ayan041"
                             target="_blank"
                             className="p-3 bg-gray-800 rounded-full hover:bg-purple-600 transition-all shadow-lg hover:shadow-purple-500/40"
                         >
                             <FaGithub className="text-xl" />
                         </a>
                         <a
-                            href="https://linkedin.com/in/yourusername"
+                            href="https://www.linkedin.com/in/ayan-jana-21778724a"
                             target="_blank"
                             className="p-3 bg-gray-800 rounded-full hover:bg-purple-600 transition-all shadow-lg hover:shadow-purple-500/40"
                         >
                             <FaLinkedin className="text-xl" />
                         </a>
                         <a
-                            href="mailto:ayan@example.com"
+                            href="mailto:ayanjana300702@gmail.com"
                             className="p-3 bg-gray-800 rounded-full hover:bg-purple-600 transition-all shadow-lg hover:shadow-purple-500/40"
                         >
                             <FaEnvelope className="text-xl" />

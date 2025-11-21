@@ -1,8 +1,7 @@
 import React, { useState } from "react";
-import { projects as projectData } from "../../constants";
+import { projects } from "../../constants";
 
 const Work = () => {
-    const [projectList, setProjectList] = useState(projectData);
     const [selectedProject, setSelectedProject] = useState(null);
 
     const handleOpenModal = (project) => {
@@ -11,12 +10,6 @@ const Work = () => {
 
     const handleCloseModal = () => {
         setSelectedProject(null);
-    };
-
-    const handleRemoveProject = (id) => {
-        const updated = projectList.filter((project) => project.id !== id);
-        setProjectList(updated);
-        handleCloseModal(); // Close modal after deleting
     };
 
     return (
@@ -30,13 +23,13 @@ const Work = () => {
                 <div className="w-32 h-1 bg-purple-500 mx-auto mt-4"></div>
                 <p className="text-gray-400 mt-4 text-lg font-semibold">
                     A showcase of the projects I have worked on, highlighting my skills
-                    and experience in various technologies.
+                    and experience in various technologies
                 </p>
             </div>
 
             {/* Projects Grid */}
             <div className="grid gap-12 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
-                {projectList.map((project) => (
+                {projects.map((project) => (
                     <div
                         key={project.id}
                         onClick={() => handleOpenModal(project)}
@@ -71,12 +64,10 @@ const Work = () => {
                 ))}
             </div>
 
-            {/* Modal */}
+            {/* Modal Container */}
             {selectedProject && (
                 <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-90 p-4">
                     <div className="bg-gray-900 rounded-xl shadow-2xl lg:w-full w-[90%] max-w-3xl overflow-hidden relative">
-
-                        {/* Close Button */}
                         <div className="flex justify-end p-4">
                             <button
                                 onClick={handleCloseModal}
@@ -87,7 +78,6 @@ const Work = () => {
                         </div>
 
                         <div className="flex flex-col">
-                            {/* Modal Image */}
                             <div className="w-full flex justify-center bg-gray-900 px-4">
                                 <img
                                     src={selectedProject.image}
@@ -95,8 +85,6 @@ const Work = () => {
                                     className="lg:w-full w-[95%] object-contain rounded-xl shadow-2xl"
                                 />
                             </div>
-
-                            {/* Modal Content */}
                             <div className="lg:p-8 p-6">
                                 <h3 className="lg:text-3xl font-bold text-white mb-4 text-md">
                                     {selectedProject.title}
@@ -104,8 +92,6 @@ const Work = () => {
                                 <p className="text-gray-400 mb-6 lg:text-base text-xs">
                                     {selectedProject.description}
                                 </p>
-
-                                {/* Tags */}
                                 <div className="flex flex-wrap gap-2 mb-6">
                                     {selectedProject.tags.map((tag, index) => (
                                         <span
@@ -116,40 +102,24 @@ const Work = () => {
                                         </span>
                                     ))}
                                 </div>
-
-                                {/* Buttons */}
-                                <div className="flex flex-wrap gap-4">
-
-                                    {/* View Code */}
+                                <div className="flex gap-4">
                                     <a
                                         href={selectedProject.github}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="flex-1 bg-gray-800 hover:bg-purple-800 text-gray-400 lg:px-6 lg:py-2 px-2 py-1 rounded-xl lg:text-xl text-sm font-semibold text-center"
+                                        className="w-1/2 bg-gray-800 hover:bg-purple-800 text-gray-400 lg:px-6 lg:py-2 px-2 py-1 rounded-xl lg:text-xl text-sm font-semibold text-center"
                                     >
                                         View Code
                                     </a>
-
-                                    {/* Live Demo */}
                                     <a
                                         href={selectedProject.webapp}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="flex-1 bg-purple-600 hover:bg-purple-800 text-white lg:px-6 lg:py-2 px-2 py-1 rounded-xl lg:text-xl text-sm font-semibold text-center"
+                                        className="w-1/2 bg-purple-600 hover:bg-purple-800 text-white lg:px-6 lg:py-2 px-2 py-1 rounded-xl lg:text-xl text-sm font-semibold text-center"
                                     >
                                         View Live
                                     </a>
-
-                                    {/* Remove Project Button */}
-                                    <button
-                                        onClick={() => handleRemoveProject(selectedProject.id)}
-                                        className="flex-1 bg-red-600 hover:bg-red-800 text-white lg:px-6 lg:py-2 px-2 py-1 rounded-xl lg:text-xl text-sm font-semibold"
-                                    >
-                                        Remove Project
-                                    </button>
-
                                 </div>
-
                             </div>
                         </div>
                     </div>

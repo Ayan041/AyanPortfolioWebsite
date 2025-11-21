@@ -180,8 +180,8 @@ export const projects = [
             "A simple React-based text utility app where users can transform text, copy text, remove spaces, count words/characters and more.",
         image: TextUtils,
         tags: ["React", "JavaScript", "Bootstrap"],
-        github: "https://github.com/yourusername/TextUtils",
-        webapp: "https://textutils-demo.netlify.app/",
+        github: "https://github.com/Ayan041/textutils",
+        webapp: "https://chat-application-jtbz.vercel.app/",
     },
     {
         id: 2,
