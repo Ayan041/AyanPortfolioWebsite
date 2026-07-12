@@ -99,7 +99,7 @@ const Contact = () => {
                         </a>
 
                         <a
-                            href="https://www.linkedin.com/in/ayan-jana-21778724a"
+                            href="https://www.linkedin.com/in/ayanjana3002/"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-gray-400 hover:text-purple-500 text-2xl transition duration-300"

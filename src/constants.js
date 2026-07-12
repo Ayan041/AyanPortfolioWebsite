@@ -27,8 +27,9 @@ import netlifyLogo from './assets/tech_logo/netlify.png';
 import vercelLogo from './assets/tech_logo/vercel.png';
 
 // Experience Section Logo's
-import webverseLogo from './assets/company_logo/launched_logo.png';
-import agcLogo from './assets/company_logo/codehelp_logo.png';
+import launchedGlobalLogo from './assets/company_logo/launched_logo.png';
+import codeHelpLogo from './assets/company_logo/codehelp_logo.png';
+import corelynxLogo from './assets/company_logo/corelynx_inc_logo.jpg'
 // import newtonschoolLogo from './assets/company_logo/newtonschool_logo.png';
 
 // Education Section Logo's
@@ -39,8 +40,9 @@ import bmnLogo from './assets/education_logo/bmn_logo.jpeg';
 import TextUtils from './assets/work_logo/TextUtils.png';
 import GoFood from './assets/work_logo/GoFood.png';
 import CodeReview from './assets/work_logo/CodeReview.png';
-import Recipy from './assets/work_logo/Recipy.png'
-
+import Recipy from './assets/work_logo/Recipy.png';
+import FinanceTracker from "./assets/work_logo/FinanceTracker.png";
+import clkclk from "./assets/work_logo/clkclk.png";
 
 
 export const SkillsInfo = [
@@ -91,10 +93,30 @@ export const SkillsInfo = [
 export const experiences = [
     {
         id: 1,
-        img: webverseLogo,
+        img: corelynxLogo,
+        role: "Associate Developper -Trainee",
+        company: "Corelynx Solution Pvt Ltd",
+        date: "Feb 2026 - Present",
+        desc: "Working as a Full Stack MERN Developer on the ClkClk CRM project, contributing to the design, development, and maintenance of scalable CRM features. Developed and integrated RESTful APIs using Node.js and Express.js, built responsive user interfaces with React.js, and managed data using MongoDB. Implemented authentication, role-based access control, automation workflows, email notifications, subscription management, and third-party integrations. Collaborated with cross-functional teams in an Agile environment, participated in code reviews, resolved production and staging issues, and optimized application performance to deliver secure, reliable, and user-friendly CRM solutions.",
+        skills: [
+            "React JS",
+            "Node JS",
+            "Express JS",
+            "MongoDB",
+            "JWT",
+            "BootStrap 3 CSS",
+            "Node-cron",
+            "Stripe",
+            "QuickBooks online",
+            "Git",
+        ],
+    },
+    {
+        id: 2,
+        img: launchedGlobalLogo,
         role: "Fullstack Web3 Developer",
         company: "Launched Global",
-        date: "July 2025 - Present",
+        date: "July 2025 - August 2025",
         desc: "Contributing to the development of decentralized web applications with a focus on blockchain integration. Built and optimized full-stack features using the MERN stack, integrated Web3 functionalities, and collaborated on smart contract interactions. Worked in a fast-paced, agile environment to deliver scalable and secure DApps.",
         skills: [
             "HTML",
@@ -111,8 +133,8 @@ export const experiences = [
         ],
     },
     {
-        id: 2,
-        img: agcLogo,
+        id: 3,
+        img: codeHelpLogo,
         role: "MERN Stack Trainee",
         company: "CodeHelp by Love Babbar",
         date: "August 2024 - June 2025",
@@ -175,6 +197,26 @@ export const education = [
 export const projects = [
     {
         id: 1,
+        title: "Clkclk",
+        description:
+            "Wroking Phase: A full-stack CRM platform designed to manage customer loyalty and rewards programs. It enables businesses to create reward campaigns, automate customer engagement, track reward points, manage memberships and subscriptions, and enhance customer retention through a secure and scalable web application.",
+        image: clkclk,
+        tags: ["React", "Node", "Express", "Bootstrap 3 CSS", "MongoDb", "Stripe", "QuickBooks Online"],
+        github: "https://www.clkclk.com/r",
+        webapp: "https://www.clkclk.com/",
+    },
+    {
+        id: 2,
+        title: "Personal Financial Tracker",
+        description:
+            "A full-stack personal finance management application that enables users to track income and expenses, categorize transactions, monitor budgets, and visualize financial insights through an intuitive and responsive dashboard.",
+        image: FinanceTracker,
+        tags: ["React", "Node", "Express", "CSS", "MongoDb"],
+        github: "https://github.com/Ayan041/personal-finance-tracker",
+        webapp: "https://personal-finance-tracker-xi-three.vercel.app/",
+    },
+    {
+        id: 3,
         title: "TextUtils",
         description:
             "A simple React-based text utility app where users can transform text, copy text, remove spaces, count words/characters and more.",
@@ -184,7 +226,7 @@ export const projects = [
         webapp: "https://chat-application-jtbz.vercel.app/",
     },
     {
-        id: 2,
+        id: 4,
         title: "GoFood",
         description:
             "A full-stack MERN food ordering web app with user authentication, cart system, admin panel, and MongoDB backend.",
@@ -194,7 +236,7 @@ export const projects = [
         webapp: "https://github.com/Ayan041/GoFood",
     },
     {
-        id: 3,
+        id: 5,
         title: "CodeReview",
         description:
             "An AI-powered MERN application that uses Gemini API to review code, highlight errors, and give improvement suggestions.",
@@ -204,7 +246,7 @@ export const projects = [
         webapp: "https://github.com/Ayan041/Code-Reviewer",
     },
     {
-        id: 4,
+        id: 6,
         title: "Recipy",
         description:
             "A recipe web app built using HTML, CSS and JavaScript showing recipe ingredients, steps, and cooking videos.",
